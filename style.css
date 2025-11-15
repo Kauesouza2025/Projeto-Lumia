@@ -1,0 +1,341 @@
+body {
+    background-color: #F6EDD7;
+}
+
+
+
+.meu-botao {
+    display: inline-block;
+    margin: 90px auto;
+    margin-right: 30px;
+    justify-content: center;
+    padding: 1px 18px;
+    background-color: #295538;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    font-size: 50px;
+    text-align: center;
+    text-decoration: none;
+    font-family: 'Cherry Bomb One', cursive;
+    box-shadow: -5px 5px 0px #67d88c;
+    transition: background-color 0.3s;
+}
+
+
+
+.container-imagem-logo {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container-botoes {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.barra-colorida-rodape {
+    display: flex;
+    /* Alinha os blocos de cor um ao lado do outro */
+    width: 100%;
+    /* Faz a barra ocupar a largura total */
+    height: 15px;
+    /* Defina a altura que desejar para a barra */
+
+    /* Isso fixa a barra na parte inferior da tela */
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+.segmento-cor {
+    /* Isso faz com que cada segmento cresça e ocupe
+     exatamente o mesmo espaço (1/5 da largura total) */
+    flex-grow: 1;
+}
+
+
+
+
+
+
+
+
+
+.main-container {
+    display: flex;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+
+.logo-column {
+    flex: 1;
+    /* Ocupa metade do espaço */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    
+}
+
+.logo-column img {
+    max-width: 90%;
+    /* Ajusta o logo para não ficar muito grande */
+    height: auto;
+}
+
+.form-column {
+    flex: 1;
+    /* Ocupa a outra metade */
+    background-color: #2a5a41;
+    /* Verde escuro da imagem */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    border-radius: 40px;
+    color: white;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-right: 120px;
+    margin-left: 120px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 600px;
+    /* Limita a largura do formulário */
+}
+
+.login-header {
+    text-align: center;
+    display: inline-flex;
+    text-align: center;
+    align-items: center;
+    font-size: 100px;
+    justify-content: center;
+    margin-bottom: 40px;
+    font-family: cherry bomb one, cursive;
+}
+
+.sol-decoracao {
+    width: 150px;
+    /* Ajuste o tamanho do sol */
+    margin-right: 1px;
+    margin-right: auto;
+    margin-top: auto;
+
+}
+
+.login-header h2 {
+    font-size: 2.8rem;
+    /* Aumenta o texto */
+    margin: 0;
+    line-height: 1.1;
+    color: white;
+}
+
+
+
+.login-form .form-group {
+    margin-bottom: 20px;
+    font-family: 'cherry bomb one', cursive;
+    color: white;
+
+}
+
+.login-form label {
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+}
+
+/* * 9. SOBRESCREVENDO O BOOTSTRAP (INPUTS)
+ * Deixando os inputs com fundo branco e cantos arredondados.
+ */
+.login-form .form-control {
+    width: 100%;
+    margin: 0;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 20px 15px;
+    font-family: cherry bomb one, cursive;
+    font-size: 1rem;
+}
+
+.form-control {
+    font-family: 'cherry bomb one', cursive;
+    font-size: 1.2rem;
+    color: #4b4b4b;
+}
+
+.form-group input::placeholder {
+    font-family: 'cherry bomb one', cursive;
+    font-size: 1rem;
+    color: #a9a9a9;
+}
+
+
+/* * 10. LINK "ESQUECI MINHA SENHA"
+ */
+.forgot-password {
+    display: block;
+    text-align: right;
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    margin-top: -10px;
+    /* Puxa para mais perto do campo senha */
+    margin-bottom: 25px;
+}
+
+.forgot-password:hover {
+    color: #f7cd44;
+    /* Amarelo do sol no hover */
+    text-decoration: underline;
+}
+
+/* * 11. BOTÃO "ENTRAR"
+ * Estilo customizado para o botão.
+ */
+.btn-login {
+    width: 60%;
+    margin: center;
+    padding: 10px;
+    font-family: 'cherry bomb one', cursive;
+    font-size: 1.8rem;
+    color: white;
+    background-color: #2a5a41;
+    /* Mesmo verde do fundo */
+    border: 1px solid #67d88c;
+    border-radius: 14px;
+    cursor: pointer;
+    font-size: 30px;
+    text-align: center;
+    text-decoration: none;
+    font-family: 'Cherry Bomb One', cursive;
+    box-shadow: -5px 5px 0px #67d88c;
+    transition: background-color 0.3s;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.btn-login:hover {
+    background-color: #3a7a51;
+    /* Verde um pouco mais claro */
+}
+
+/* * 12. FLORES DECORATIVAS
+ * Centraliza as flores na base do formulário.
+ */
+.flores-decoracao {
+    display: flex;
+    width: 180px;
+    /* Ajuste o tamanho das flores */
+    margin-top: 5px;
+    margin-left: auto;
+
+
+}
+
+.form-enter {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 2rem;
+    font-family: 'cherry bomb one', cursive;
+}
+
+.form-enter a {
+    color: #67d88c;
+    text-decoration: none;
+}
+
+.form-enter a:hover {
+    text-decoration: underline;
+}
+
+
+
+.main-container-inicio {
+    display: flex;
+    width: 100vw;
+    min-height: 100vh;
+    flex-direction: row;
+    /* Alinha os itens verticalmente */
+    justify-content: center;
+    /* Centraliza verticalmente */
+    align-items: flex-start;
+    /* Centraliza horizontalmente */
+    gap: 2px;
+    flex-wrap: wrap;
+    /* Permite que os itens quebrem linha se necessário */
+}
+
+.container-card-inicio1 {
+    flex: 1;
+    /* Ocupa metade do espaço */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 200px;
+
+}
+
+.container-card-inicio1 img {
+    max-width: 80%;
+    /* Ajusta o logo para não ficar muito grande */
+    height: auto;
+}
+
+
+.container-card-inicio2 {
+    flex: 1;
+    /* Ocupa metade do espaço */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 200px;
+}
+
+
+
+.container-imagem-logo-inicio {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+
+
+.container-imagem-logo-inicio img {
+    max-width: 100%;
+    height: auto;
+    width: 600px;
+}
+
+
+
+/* * 13. AJUSTES PARA TELAS MENORES (RESPONSIVO)
+ * Em celulares, as colunas ficarão uma em cima da outra.
+ */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+        /* Empilha as colunas */
+    }
+
+    .form-column {
+        /* Remove os cantos arredondados no celular */
+        border-radius: 0;
+    }
+
+    .logo-column {
+        padding: 40px 20px;
+        /* Mais espaço para o logo */
+    }
+}

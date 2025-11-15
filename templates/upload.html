@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload de Imagem</title>
+</head>
+<body>
+    <h2>Upload de Nova Imagem</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        
+        {% csrf_token %}
+        
+        {{ form.as_p }}
+
+        {% if form.errors %}
+            <div style="color: red;">
+                <h4>Ocorreram erros:</h4>
+                {{ form.errors }}
+            </div>
+        {% endif %}
+
+        <button type="submit">Enviar Imagem</button>
+    </form>
+</body>
+</html>
